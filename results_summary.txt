@@ -1,0 +1,8 @@
+GNN Molecular Property Prediction Results
+==================================================
+Model: 3-layer GCN with hidden dim 128
+MAE: 0.2165 eV
+RMSE: 0.2933 eV
+R² Score: 0.9482
+Best validation loss: 0.0485
+Target range in test set: [2.0136, 16.9282] eV
